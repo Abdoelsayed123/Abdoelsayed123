@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Abdelrahman Elsayed 👋</h1>
-<h3 align="center">Junior Odoo Developer · Custom Odoo Modules · B2B Sales Background</h3>
+<h3 align="center">Junior Odoo Developer · Python & Custom Odoo Modules · 2+ Years B2B Sales Experience in KSA</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdo-elsayed-odoo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-abdo--elsayed--odoo-0A66C2"/></a>
@@ -12,7 +12,7 @@
 
 - 🛠️ Freelance **Odoo Developer**, building custom modules for **NOVA**, a candle retail brand
 - 🎓 **Computer Science** graduate, El Shorouk Academy (2021 – 2025)
-- 💼 2 years of remote **B2B sales** at Shgardi in the Saudi market, so I understand the sales and customer workflows that Odoo is built to support
+- 💼 2+ years of remote **B2B sales** at Shgardi in the Saudi market, so I understand the sales and customer workflows that Odoo is built to support
 - 🌍 Open to **Junior Odoo Developer** roles in Egypt and the GCC
 
 ---
